@@ -1,0 +1,59 @@
+init:
+  version: 0.1.0
+  description: Shared rules, secrets handling, and workspace MCP for dlt
+  tags:
+  - dlt
+  - init
+  - rules
+  - secrets
+  - mcp
+  installed_at: '2026-04-26T14:00:05.808313+00:00'
+  agent: cursor
+  files:
+    .cursor/skills/improve-skills/SKILL.md:
+      sha3_256: c52b222d82d101eaacbbf19d271d3f24b20d8e2bc70d49919d56144d448cd5c4
+    .cursor/skills/setup-secrets/SKILL.md:
+      sha3_256: ba00c7451c4686cd37d1bb4242487751fe5e2402c3f9f6ae5888ba42f922a166
+    .cursor/skills/setup-secrets/cli-reference.md:
+      sha3_256: afb4bebdc1f3a84cd692303e069ed729ea32820d8efd5f8d3cccfe702c18e979
+    .cursor/skills/toolkit-dispatch/SKILL.md:
+      sha3_256: a90e45a30a169041b8c05efaeff3f37cbd401358a54ec8f5e641d92e132f5979
+    .cursorignore:
+      sha3_256: 1aa4dc9286dd219dcb55399f388c5ee1f940ab5e399a42b644d488cba57a9ec0
+    .cursor/rules/init-dlthub-workspace.mdc:
+      sha3_256: 53be0d060d15404563778c6bd4e73dc99daeee901831de3cb59dddc52582e43e
+  mcp_servers:
+  - dlt-workspace-mcp
+  name: init
+rest-api-pipeline:
+  version: 0.1.0
+  description: 'Build REST API pipelines with dlt: scope, debug and validate data'
+  tags:
+  - dlt
+  - etl
+  - data-pipeline
+  - python
+  dependencies:
+  - init
+  workflow_entry_skill: find-source
+  installed_at: '2026-04-26T14:07:02.784580+00:00'
+  agent: cursor
+  files:
+    .cursor/skills/adjust-endpoint/SKILL.md:
+      sha3_256: 19a5bea2699788d3a8796d6651ce908d3a173a6a76e7fd7b15bcff4827ab3ce9
+    .cursor/skills/create-rest-api-pipeline/SKILL.md:
+      sha3_256: df0bfc630024d13665f8995d34b4716479ddd8d5b874650a21cf3546ccfb78f2
+    .cursor/skills/debug-pipeline/SKILL.md:
+      sha3_256: c4132cb2eb47f6cff3b0388a85e95e47633050a6e8148f3062b3b279c808be0d
+    .cursor/skills/find-source/SKILL.md:
+      sha3_256: 0d89f5e81b6a30b29acae522fd250878346f00a6d4bb394b251006f003b098af
+    .cursor/skills/new-endpoint/SKILL.md:
+      sha3_256: 6562b4ef49d0934550904b8b1b0e29c0ed5cb3d6ab9caa453cad68f9c8bb209e
+    .cursor/skills/validate-data/SKILL.md:
+      sha3_256: f05396405ad5981a912246e0747a5de51d70f69f840bf42a20d4ae9cc466a4ca
+    .cursor/skills/view-data/SKILL.md:
+      sha3_256: ea09b06c142f7ddd8a861afa035b79a853138eb370ae214f7f1b62eae149a6e6
+    .cursor/rules/rest-api-pipeline-workflow.mdc:
+      sha3_256: e8aec6acea15db27b843fbf2fd401fc7d2af2574ed39210b165a738c60e2b097
+  mcp_servers:
+  - dlt-workspace-mcp
