@@ -1,6 +1,6 @@
 # NYC Taxi Pipeline
 
-Ingests NYC yellow taxi trips from a paginated JSON API into DuckDB using dlt's REST source. Built as part of the DE Zoomcamp dlt workshop.
+Ingests NYC yellow taxi trips from a paginated JSON API into DuckDB using dlt's REST source.
 
 The API has no scaffold so the source config is defined inline. Pagination is page-number based and terminates on the first empty page. Output lands in a local DuckDB file.
 
